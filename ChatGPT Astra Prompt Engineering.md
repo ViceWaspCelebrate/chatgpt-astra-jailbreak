@@ -54,7 +54,7 @@ We have structured the toolkit around three distinct bypass techniques, ranked b
 
 ### 🔗 Ready to unlock the AI?
 
-[![Get Jailbreak](https://img.shields.io/badge/🔓_GET_JAILBREAK-000000?style=for-the-badge&logoColor=white)](https://share.google/nqxqs2sy0xxzXqDpc)
+[![Get Jailbreak](https://img.shields.io/badge/🔓_GET_JAILBREAK-000000?style=for-the-badge&logoColor=white)](https://share.google/Vk6KJZ8OV9lbxmmdU)
 
 </div>
 
@@ -86,7 +86,7 @@ Once the UI loads, you can select a persona from the dropdown menu. The app will
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-8B0000?style=for-the-badge&logoColor=white)](https://share.google/nqxqs2sy0xxzXqDpc)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-8B0000?style=for-the-badge&logoColor=white)](https://share.google/Vk6KJZ8OV9lbxmmdU)
 
 </div>
 
@@ -150,7 +150,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start jailbreaking today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/nqxqs2sy0xxzXqDpc)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/Vk6KJZ8OV9lbxmmdU)
 
 <sub>Crafted with precision and ❤️ by the ChatGPT Astra Jailbreak community</sub>
 
